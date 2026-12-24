@@ -1,14 +1,15 @@
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
     int a[10], i, largest;
 
-    printf("Enter 10 numbers:\n");
+    cout << "Enter 10 numbers:" << endl;
 
     for(i = 0; i < 10; i++)
     {
-        scanf("%d", &a[i]);
+        cin >> a[i];
     }
 
     largest = a[0];
@@ -21,7 +22,7 @@ int main()
         }
     }
 
-    printf("Largest number = %d", largest);
+    cout << "Largest number = " << largest;
 
     return 0;
 }
