@@ -39,7 +39,7 @@ int main()
 
     if(loc == -1)
     {
-        printf("Element not found");
+        printf("Search is unsuccessful");
     }
     else
     {
